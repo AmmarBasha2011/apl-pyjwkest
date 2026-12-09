@@ -1,20 +1,20 @@
 {
-  "name": "pyjwkest",
-  "package": "pyjwkest",
-  "version": "1.0.0",
-  "title": "مكتبة pyjwkest — مكتبة jwkest للغة APL للغة APL",
-  "description": "مكتبة jwkest للغة APL. كلمات عربية للغة APL تلف حزمة jwkest.",
-  "entry": "pyjwkest_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "pyjwkest"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "pyjwkest"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-pyjwkest"
+ "name": "pyjwkest",
+ "package": "pyjwkest",
+ "version": "1.0.0",
+ "title": "مكتبة pyjwkest للغة APL",
+ "description": "مكتبة jwkest للغة APL. كلمات عربية للغة APL تلف حزمة jwkest.",
+ "entry": "pyjwkest_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "pyjwkest"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "pyjwkest"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-pyjwkest"
 }
